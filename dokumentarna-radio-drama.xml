@@ -15,7 +15,16 @@
       <title>Dokumentarna radio drama</title>
       <link>https://raw.githubusercontent.com/vzornjak/open-feed/main/dokumentarna-radio-drama.xml</link>
     </image>
-    <lastBuildDate>Wed, 25 Nov 2026 17:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Na neki dalek način</title>
+      <description>Dokumentarna radiodrama je osobita radijska emisija, u svijetu poznatija kao radio feature, koja nastoji bilježiti vrijeme i stvarnost u kojoj živimo obraćajući pri tom naročitu pozornost na zvuk i strukturu donošenja priče.</description>
+      <link>https://radio.hrt.hr/slusaonica/dokumentarna-radio-drama?epizoda=202612021700</link>
+      <guid isPermaLink="false">urn:open-feed:dokumentarna-radio-drama:audio:1443605</guid>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://api.hrt.hr/media/60/cf/20261202-dokumentarna-radio-drama-38181769-20261109130550.mp3" length="34887073" type="audio/mpeg" />
+      <itunes:image href="https://api.hrt.hr/media/9f/15/image00071-20211204145356.webp" />
+    </item>
     <item>
       <title>Nikica Klobučar: „Tko se još sjeća Pirga? – životna priča Anđelke Martić“</title>
       <description>Dokumentarna radio drama „Tko se još sjeća Pirga?“ portret je hrvatske književnice i sudionice NOB-a Anđelke Martić. Nekada omiljena dječja spisateljica za svoj književni rad dobila je mnoga priznanja i nagrade, a njezino najpoznatije djelo, kratki roman Pirgo, priča o prijateljstvu dječaka i laneta u danima Drugog svjetskog rata, do 1991. godine bio je obvezatna školska lektira u svim državama bivše Jugoslavije. Sjećajući se događaja koji su obilježili njezin život (ali i živote mnogih drugih) Anđelka Martić pripovijeda o vlastitom odrastanju, susretu s kraljem Aleksandrom, odnosu sa starijim bratom, odlasku u partizane i sudjelovanju u Drugom svjetskom ratu te književnom i uredničkom radu.</description>
