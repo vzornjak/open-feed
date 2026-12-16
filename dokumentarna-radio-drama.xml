@@ -15,7 +15,16 @@
       <title>Dokumentarna radio drama</title>
       <link>https://raw.githubusercontent.com/vzornjak/open-feed/main/dokumentarna-radio-drama.xml</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 17:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:00:00 GMT</lastBuildDate>
+    <item>
+      <title>ČUVAR LOGORA</title>
+      <description>Radijski dokumentarac Dramskog programa Hrvatskog radija â€žČuvar logoraâ€ť proglašen je najboljim europskim radijskim dokumentarcem u 2026. godini u Berlinu na festivalu Prix Europa.</description>
+      <link>https://radio.hrt.hr/slusaonica/dokumentarna-radio-drama?epizoda=202612161700</link>
+      <guid isPermaLink="false">urn:open-feed:dokumentarna-radio-drama:audio:1448006</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://api.hrt.hr/media/d0/b1/20261216-dokumentarna-radio-drama-38172725-20261117115551.mp3" length="32687622" type="audio/mpeg" />
+      <itunes:image href="https://api.hrt.hr/media/9f/15/image00071-20211204145356.webp" />
+    </item>
     <item>
       <title>Višnja Biti:"Prije sam proplivao nego prohodao"</title>
       <description>"Prije sam proplivao nego prohodao" riječi su zagrepčanina Ivana Budaka (27) za kojeg i prijatelji i roditelji kažu da je izrazito duhovit, zanimljiv i s njim nikad nijen dosadno. Naime, Ivan je rođen s dječjom paralizom i kreće se uz pomoć hodalice ili invalidskih kolica, no to ga ni najmanje nije omelo da živi dinamično i aktivno možda i više od mnogih svojih vršnjaka. Nakon završene srednje škole odlučio se za izvaninsitucijalno obrazovanje, već prema interesima, a njih uistinu ima napretek. Trenutačno pohađa seminare za pomoćnog trenera za  invalidne osobe, a već godinama i sam  trenira plivanje i boćanje i to vrlo uspješno. Za ovu emisiju  snimali smo ga u njegovoj svakodnevici, bili s njim na treninzima, razgovarali s trenerima, pratili ga   u njegovom kretanju u invalidskim kolicima po ulicama tramvajima i autobusima u čemu mu svesrdno pomaže njegov osobni asistent Adam Šeruga, njegov vršnjak i prijatelj. Zajedno odlaze u kafiće, na pizzu i kolače, šetnje prirodom,u kino, na sportske utakmice i koncerte. S roditeljima od malena mnogo putuje i  oni su ga u potpunosti uključili u svoj i inače dinamičan život, poštujući pri tom njegove mogućnosti i interese. Ivan kaže da su mu oni životni uzori. U ovoj emisiji uz Ivana sudjeluje i njegov osobni asistent, njegovi roditelji Vesna i Neven, treneri i nećakinje.</description>
