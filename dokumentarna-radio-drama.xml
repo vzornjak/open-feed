@@ -15,7 +15,16 @@
       <title>Dokumentarna radio drama</title>
       <link>https://raw.githubusercontent.com/vzornjak/open-feed/main/dokumentarna-radio-drama.xml</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 17:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:00:00 GMT</lastBuildDate>
+    <item>
+      <title>OVO JE RATNI DNEVNIK IZVJEŠTAVA PAVO URBAN</title>
+      <description>24.9.2012. Na 64. izdanju Prix Italia, jednog od dva najveća svjetska radijska festivala, koji je ove godine održan u Torinu, dokumentarna emisija Hrvoja Ivankovića, â€žOvo je ratni dnevnik. Izvještava Pavo Urban.â€ś, nastala u produkciji Dramskog programa Hrvatskoga radija, izabrana je među tri najbolje u kategoriji Dokumentarne radiodrame. Prvu nagradu osvojio je dokumentarac norveškog radija â€žSense and Sensibilityâ€ś, a uz hrvatsku emisiju (koja je u glasovanju međunarodnog ocjenjivačkog suda zauzela drugo mjesto) posebno priznanje za izuzetnu kvalitetu dobila je i emisija kanadskoga CBC-a. Dokumentarac â€žOvo je ratni dnevnik. Izvještava Pavo Urban.â€ś priča je o ratnom dnevniku dubrovačkog fotografa Pava Urbana, poslanog u obliku pisma njegovoj djevojci Mari Bratoš koja se tada školovala u Americi. Snažno svjedočanstvo o ljubavi i ratu, ali i čudesna anticipacija budućnosti, Pavov je dnevnik stigao u Ameriku potkraj prosinca 1991., nekoliko tjedana nakon što je njegov autor poginuo dok je snimao najžešće granatiranje svog rodnog grada. U emisiji su, uz korištenje raznih arhivskih snimaka, sudjelovali Mara Bratoš, Antun Maračić i glumac Frano Mašković, ton majstor bio je Srđan Nogić, a urednik Ljubo Pauzin, Dokumentarna radio drama Hrvoja Ivankovića na Prix Italiji se našla u konkurenciji 39 emisija s pet kontinenta, a uvrštena je i u selekciju festivala Prix Europa, koji će se održati od 20. do 27. listopada 2012. u Berlinu. KULTURNI PORTRAIT HRVOJE IVANKOVIĆ: â€žOVO JE RATNI DNEVNIK. IZVJEŠTAVA PAVO URBANâ€ś (premijera) Dubrovački fotograf Pavo Urban poginuo je prije točno dvadeset godina, 6. prosinca 1991., dok je snimao barbarsko granatiranje svog rodnog grada. Dvadesetak dana poslije Urbanove pogibije njegova djevojka Mara Bratoš, koja se tada školovala u Americi, dobila je Pavovo posljednje pismo, napisano u obliku ratnog dnevnika. Dokumentarna radio-drama Hrvoja Ivankovića priča je o tom neobičnom dokumentu i s njim povezanom nizu događanja</description>
+      <link>https://radio.hrt.hr/slusaonica/dokumentarna-radio-drama?epizoda=202612231700</link>
+      <guid isPermaLink="false">urn:open-feed:dokumentarna-radio-drama:audio:1448061</guid>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://api.hrt.hr/media/4c/af/20261223-dokumentarna-radio-drama-38172907-20261117123055.mp3" length="39447796" type="audio/mpeg" />
+      <itunes:image href="https://api.hrt.hr/media/9f/15/image00071-20211204145356.webp" />
+    </item>
     <item>
       <title>ČUVAR LOGORA</title>
       <description>Radijski dokumentarac Dramskog programa Hrvatskog radija â€žČuvar logoraâ€ť proglašen je najboljim europskim radijskim dokumentarcem u 2026. godini u Berlinu na festivalu Prix Europa.</description>
